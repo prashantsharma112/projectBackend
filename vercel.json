@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "zyloZyraxBackend/wsgi.py",
+      "src": "freakfit/wsgi.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "zyloZyraxBackend/wsgi.py"
+      "dest": "freakfit/wsgi.py"
     }
   ]
 }
